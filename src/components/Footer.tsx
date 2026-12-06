@@ -28,7 +28,7 @@ export const Footer = () => {
               <ul className="flex flex-col gap-4 text-indigo-700">
                 <li>
                   <a
-                    href="https://github.com/IvanARM21"
+                    href="https://github.com/Ivanrms371"
                     className="text-neutral-400 font-medium hover:text-neutral-300 transition-colors duration-200 "
                     aria-label="My Github Account"
                     target="_blank"
@@ -60,7 +60,7 @@ export const Footer = () => {
               <ul className="flex flex-col gap-4">
                 <li>
                   <a
-                    href="mailto:ivanrms371@gmail.com"
+                    href="mailto:ivanrmf371@gmail.com"
                     className="text-neutral-400 font-medium hover:text-neutral-300 transition-colors duration-200"
                   >
                     ivanrms371@gmail.com
